@@ -23,8 +23,33 @@ const AuthProvider = ({children}) => {
             photoURL:photo,
         });
     }
+    const logOut = ()=>{
+        setLoading(true)
+        return signOut(auth)
+    }
+    useEffect(()=>{
+        const unsubscribe = onAuthStateChanged(auth,(currentUser)=>{
+            setUser(currentUser);
+            setLoading(false);
+        })
+        return ()=>{
+            unsubscribe();
+        }
+    },[])
 
-  return null;
+    const shareTools = {
+        user,
+        loading,
+        createUser,
+        logIn,
+        updateUser,
+        logOut
+    }
+    return (
+        <AuthContext.Provider value={shareTools}>
+            {children}
+        </AuthContext.Provider>
+    );
 };
 
 export default AuthProvider;

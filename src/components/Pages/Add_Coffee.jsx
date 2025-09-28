@@ -37,8 +37,33 @@ const Add_Coffee = () => {
             console.log(data);
         })
     }
+  return (
+    <div className="max-w-4xl m-auto bg-[#F4F3F0] p-6">
+      <div>
+        <div className="space-y-4 mb-4">
+        <h1 className="text-4xl text-center">Add Coffee</h1>
+        <p>It is a long established fact that a reader will be distraceted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using Content here.</p>
+        </div>
+        <form onSubmit={handleAddCoffee} className="form-control p-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div className="form-control">
+              <label htmlFor="name">
+                <span>Coffee Name:</span>
+              </label>
+                <input
+                name="name"
+                  type="text"
+                  placeholder="Coffee Name"
+                  id="name"
+                  className="input input-bordered w-full"
+                />
+            </div>
 
-  return null;
+          </div>
+        </form>
+      </div>
+    </div>
+  );
 };
 
 export default Add_Coffee;

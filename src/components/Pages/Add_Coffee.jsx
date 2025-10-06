@@ -58,6 +58,30 @@ const Add_Coffee = () => {
                   className="input input-bordered w-full"
                 />
             </div>
+            <div className="form-control">
+              <label htmlFor="Supplier">
+                <span>Supplier:</span>
+              </label>
+                <input
+                name="Supplier"
+                  type="text"
+                  placeholder="Supplier"
+                  id="Supplier"
+                  className="input input-bordered w-full"
+                />
+            </div>
+            <div className="form-control">
+              <label htmlFor="Quantity">
+                <span>Available Quantity:</span>
+              </label>
+                <input
+                name="Quantity"
+                  type="text"
+                  placeholder="Available Quantity"
+                  id="Quantity"
+                  className="input input-bordered w-full"
+                />
+            </div>
 
           </div>
         </form>

@@ -130,7 +130,21 @@ const Add_Coffee = () => {
                   className="input input-bordered w-full"
                 />
             </div>
-
+            <div className="form-control">
+              <label htmlFor="Price">
+                <span>Price:</span>
+              </label>
+                <input
+                name="Price"
+                  type="text"
+                  placeholder="Price"
+                  id="Price"
+                  className="input input-bordered w-full"
+                />
+            </div>
+            <div className="lg:col-span-2">
+                <input type="submit" className="btn bg-[#D2B48C] w-full" value="Add Coffee" />
+            </div>
           </div>
         </form>
       </div>

@@ -38,8 +38,46 @@ const Update_Coffee = () => {
             form.reset();
         })
     }
+    return (
+        <div className="max-w-4xl m-auto bg-[#F4F3F0] p-6">
+        <div>
+          <div className="space-y-4 mb-4">
+          <h1 className="text-4xl text-center">Update Coffee</h1>
+          </div>
+          <form onSubmit={handleUpdateCoffee} className="form-control p-6">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className="form-control">
+                <label htmlFor="name">
+                  <span>Coffee Name:</span>
+                </label>
+                  <input
+                  name="name"
+                    defaultValue={name}
+                    type="text"
+                    placeholder="Coffee Name"
+                    id="name"
+                    className="input input-bordered w-full"
+                  />
+              </div>
+              <div className="form-control">
+                <label htmlFor="Supplier">
+                  <span>Supplier:</span>
+                </label>
+                  <input
+                  defaultValue={supplier}
+                  name="Supplier"
+                    type="text"
+                    placeholder="Supplier"
+                    id="Supplier"
+                    className="input input-bordered w-full"
+                  />
+              </div>
 
-    return null;
+            </div>
+          </form>
+        </div>
+      </div>
+    );
 };
 
 export default Update_Coffee;

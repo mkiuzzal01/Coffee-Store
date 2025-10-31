@@ -98,6 +98,32 @@ const Update_Coffee = () => {
                     className="input input-bordered w-full"
                   />
               </div>
+              <div className="form-control">
+                <label htmlFor="Category">
+                  <span>Category:</span>
+                </label>
+                  <input
+                  defaultValue={category}
+                  name="Category"
+                    type="text"
+                    placeholder="Category"
+                    id="Category"
+                    className="input input-bordered w-full"
+                  />
+              </div>
+              <div className="form-control">
+                <label htmlFor="Details">
+                  <span>Details:</span>
+                </label>
+                  <input
+                  defaultValue={details}
+                  name="Details"
+                    type="text"
+                    placeholder="Details"
+                    id="Details"
+                    className="input input-bordered w-full"
+                  />
+              </div>
 
             </div>
           </form>

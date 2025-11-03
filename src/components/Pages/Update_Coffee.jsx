@@ -124,7 +124,35 @@ const Update_Coffee = () => {
                     className="input input-bordered w-full"
                   />
               </div>
-
+              <div className="form-control">
+                <label htmlFor="Photo">
+                  <span>Photo:</span>
+                </label>
+                  <input
+                  defaultValue={photo}
+                  name="Photo"
+                    type="text"
+                    placeholder="Photo"
+                    id="Photo"
+                    className="input input-bordered w-full"
+                  />
+              </div>
+              <div className="form-control">
+                <label htmlFor="Price">
+                  <span>Price:</span>
+                </label>
+                  <input
+                  defaultValue={price}
+                  name="Price"
+                    type="text"
+                    placeholder="Price"
+                    id="Price"
+                    className="input input-bordered w-full"
+                  />
+              </div>
+              <div className="lg:col-span-2">
+                  <input type="submit" className="btn bg-[#D2B48C] w-full" value="Update" />
+              </div>
             </div>
           </form>
         </div>

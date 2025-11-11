@@ -36,8 +36,44 @@ const Registration = () => {
             }
               form.reset()
           })
+          })
+          .catch((error)=>{
+            console.error(error);
+          })
+            // console.log(result);
+        })
+        .catch(error=>{
+            console.error(error);
+        })
+    }
+  return (
+    <div>
+      <div className="hero bg-base-200">
+        <div className="hero-content w-full flex-col">
+          <div className="text-center">
+            <h1 className="text-5xl font-bold">Register now!</h1>
+          </div>
+          <div className="card w-full max-w-2xl border-2 border-red-300 bg-[#ECEAE3]">
+            <form onSubmit={handleRegister} className="card-body">
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text">Name</span>
+                </label>
+                <input
+                  type="text"
+                  placeholder="Name"
+                  name="name"
+                  className="input input-bordered"
+                  required
+                />
+              </div>
 
-  return null;
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default Registration;

@@ -33,8 +33,39 @@ const LogIn = () => {
           console.log(result)
         })
         .catch(error=>{
+          console.log(error);
+        })
+        
 
-  return null;
+    }
+  return (
+    <div>
+      <div className="hero bg-base-200">
+        <div className="hero-content w-full flex-col">
+          <div className="text-center">
+            <h1 className="text-5xl font-bold">Login now!</h1>
+          </div>
+          <div className="card shrink-0 w-full max-w-lg border-2 border-red-300 bg-[#ECEAE3]">
+            <form onSubmit={handleLogin} className="card-body">
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text">Email</span>
+                </label>
+                <input
+                name="email"
+                  type="email"
+                  placeholder="email"
+                  className="input input-bordered"
+                  required
+                />
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default LogIn;

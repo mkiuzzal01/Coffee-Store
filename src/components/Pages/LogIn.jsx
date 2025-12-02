@@ -59,7 +59,32 @@ const LogIn = () => {
                   required
                 />
               </div>
-
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text">Password</span>
+                </label>
+                <input
+                name="password"
+                  type="password"
+                  placeholder="password"
+                  className="input input-bordered"
+                  required
+                />
+                <label className="label">
+                  <a href="#" className="label-text-alt link link-hover">
+                    Forgot password?
+                  </a>
+                </label>
+              </div>
+              <div className="form-control mt-6">
+                <button className="btn bg-[#D2B48C]">Login</button>
+                <span>
+                  If you have a account? Please{" "}
+                  <Link to="/Registration">
+                    <span className="font-semibold link">Register</span>
+                  </Link>
+                </span>
+              </div>
             </form>
           </div>
         </div>

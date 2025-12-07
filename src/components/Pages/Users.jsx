@@ -37,8 +37,41 @@ const Users = () => {
       });
 
   }
-
-  return null;
+  return (
+    <div>
+      <h1 className="text-center text-2xl">Total Users: {users.length}</h1>
+      <div className="overflow-x-auto">
+        <table className="table">
+          <thead>
+            <tr>
+              <th>SL</th>
+              <th>Name</th>
+              <th>Photo URL</th>
+              <th>Email</th>
+              <th>Creation Time</th>
+              <th>LastLog At Time</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {users.map((user, idx) => (
+              <tr key={user._id} className="bg-base-200">
+                <th>{idx + 1}</th>
+                <td>{user.Name}</td>
+                <td>{user.Image}</td>
+                <td>{user.email}</td>
+                <td>{user.creationAt}</td>
+                <td>{user.lastLogAt}</td>
+                <td>
+                    <button onClick={()=> handleDelete(user._id)} className="btn btn-error">x</button>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
 };
 
 export default Users;

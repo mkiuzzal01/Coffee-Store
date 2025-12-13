@@ -18,6 +18,19 @@ const route = createBrowserRouter([
                 element:<Home></Home>
             },
             {
+                path:'/Add_Coffee',
+                element:<Add_Coffee></Add_Coffee>
+            },
+            {
+                path:'/Update/:id',
+                loader:({params})=>fetch(`http://localhost:5000/coffee/${params.id}`),
+                element:<Update_Coffee></Update_Coffee>
+            },
+            {
+                path:'/LogIn',
+                element:<LogIn></LogIn>
+            },
+            {
 
         ]
     }

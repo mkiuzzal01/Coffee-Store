@@ -31,7 +31,14 @@ const route = createBrowserRouter([
                 element:<LogIn></LogIn>
             },
             {
-
+                path:'/Registration',
+                element:<Registration></Registration>
+            },
+            {
+                path:'/Users',
+                loader:()=> fetch('http://localhost:5000/users'),
+                element:<Users></Users>
+            }
         ]
     }
 ])
